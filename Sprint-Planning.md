@@ -28,3 +28,8 @@ User Story #8: _________________ so that ___________________
 User Story #9: _________________ so that ___________________
 
 User Story #10: _________________ so that ___________________
+
+
+# Burndown Chart
+
+A chart that illustrates our planned user-story completion timeline.
