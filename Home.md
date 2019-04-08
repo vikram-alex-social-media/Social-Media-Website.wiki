@@ -1,3 +1,3 @@
 # About Us
-### Welcome To The Social-Media-Website Wiki!
+### Welcome to Alex and Vikram's social media project
 
