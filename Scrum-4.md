@@ -2,11 +2,11 @@
 
 A picture of our standup meeting
 
-#Review of progress
+# Review of progress
 
 Overall our progress since scrum 3 was very disappointing, we didn't complete either of the user stories. 
 
-#Blocking Issues
+# Blocking Issues
 
 The main reason that we didn't complete either of the user stories was that we had several extracurriculars, tests, and assignments. The merit of this was that it motivated us to work harder to recuperate the last time. 
 
