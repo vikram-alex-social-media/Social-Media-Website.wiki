@@ -1,6 +1,6 @@
-Scrum 3
+# Standup Meeting
 
-A picture of our standup meeting
+A picture of our standup meeting:
 
 
 
@@ -10,7 +10,7 @@ Overall our progress in scrum 3 was very satisfactory, earning a 9/10 rank on ou
 
 # Blocking Issues
 
-The review of progress also showed high work completion rates, and therefore we luckily did not have ### any blocking issues### 
+The review of progress also showed high work completion rates, and therefore we luckily did not have any blocking issues
 
 # Objectives
 
